@@ -1,0 +1,7 @@
+CREATE DATABASE todo CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE todo;
+CREATE TABLE gorevler (
+id INT AUTO_INCREMENT PRIMARY KEY,
+baslik VARCHAR(200) NOT NULL,
+tamamlandi TINYINT(1) DEFAULT 0
+);
